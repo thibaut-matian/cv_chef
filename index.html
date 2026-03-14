@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thibaut Matian — Développeur & Expert Gastronomie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #fdfcf8; 
+            color: #1a1a1a;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+        .serif { font-family: 'Cormorant Garamond', serif; }
+        
+        .line-draw {
+            height: 1px;
+            background: #4A6741;
+            transform: scaleX(0);
+            animation: slideIn 1.2s forwards cubic-bezier(0.16, 1, 0.3, 1);
+            transform-origin: left;
+        }
+        @keyframes slideIn { to { transform: scaleX(1); } }
+        
+        .section-title { font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; font-weight: 600; color: #4A6741; }
+        .text-sage { color: #4A6741; }
+    </style>
+</head>
+<body class="antialiased selection:bg-sage selection:text-white">
+
+    <div class="max-w-6xl mx-auto px-5 py-8 md:px-10 md:py-20">
+        
+        <header class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-16 md:mb-24 items-center">
+            <div class="md:col-span-3 flex justify-center md:justify-start">
+                <img src="photo-thibaut.jpg" alt="Thibaut Matian" class="rounded-full w-40 h-40 md:w-48 md:h-48 object-cover border-2 border-sage/20 p-1 shadow-lg shadow-sage/10">
+            </div>
+
+            <div class="md:col-span-6 text-center md:text-left">
+                <h1 class="serif text-6xl md:text-8xl leading-[0.8] mb-6 italic lowercase">
+                    thibaut <br> <span class="not-italic ml-0 md:ml-12 text-sage">matian.</span>
+                </h1>
+                <p class="text-lg md:text-2xl font-light tracking-tight max-w-xl leading-relaxed mx-auto md:mx-0">
+                    Développeur Web & Innovateur. <br>
+                    L'exigence de la gastronomie appliquée au code.
+                </p>
+            </div>
+
+            <div class="md:col-span-3 flex flex-col justify-end text-sm space-y-1 pb-2 md:text-right">
+                <div class="line-draw mb-4 md:transform-origin-right"></div>
+                <p class="flex justify-between font-medium md:justify-end md:gap-4"><span>Marseille, FR</span> <span>13007</span></p>
+                <p class="flex justify-between md:justify-end md:gap-4"><span>Contact</span> <span>06 87 79 52 23</span></p>
+                <p class="flex justify-between lowercase text-gray-500 truncate md:justify-end md:gap-2"><span>Email</span> <span class="ml-2">thibaut.matian@gmail.com</span></p>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16">
+            
+            <aside class="md:col-span-4 space-y-12 md:space-y-16">
+                <section>
+                    <p class="section-title mb-6 italic">01 / Profil</p>
+                    <p class="serif text-2xl md:text-3xl leading-snug">
+                        28 ans. Ancien responsable de salle, je transpose la rigueur opérationnelle et la communication dans le développement web moderne.
+                    </p>
+                </section>
+
+                <section>
+                    <p class="section-title mb-6 italic">02 / Ingrédients Tech</p>
+                    <div class="space-y-8">
+                        <div>
+                            <p class="text-[10px] uppercase tracking-widest text-gray-400 mb-3">Langages & Frameworks</p>
+                            <div class="flex flex-wrap gap-x-3 gap-y-1 serif text-xl md:text-2xl">
+                                <span class="after:content-[','] last:after:content-['.']">Javascript</span>
+                                <span class="after:content-[','] last:after:content-['.']">React</span>
+                                <span class="after:content-[','] last:after:content-['.']">Express</span>
+                                <span class="after:content-[','] last:after:content-['.']">Sequelize</span>
+                                <span class="after:content-[','] last:after:content-['.']">Tailwind CSS</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-[10px] uppercase tracking-widest text-gray-400 mb-3">Outils & Environnement</p>
+                            <div class="flex flex-wrap gap-x-3 gap-y-1 serif text-xl md:text-2xl italic text-sage">
+                                <span class="after:content-[','] last:after:content-['.']">Vite</span>
+                                <span class="after:content-[','] last:after:content-['.']">Framer</span>
+                                <span class="after:content-[','] last:after:content-['.']">Adobe Pro</span>
+                                <span class="after:content-[','] last:after:content-['.']">Git</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="hidden md:block">
+                    <p class="section-title mb-6 italic">03 / Accords</p>
+                    <p class="serif text-2xl italic">Anglais, Espagnol.</p>
+                    <p class="text-[10px] mt-4 text-gray-400 uppercase tracking-widest font-bold">Permis B / Mobile en vélo</p>
+                </section>
+            </aside>
+
+            <main class="md:col-span-8 space-y-16 md:space-y-20">
+                
+                <section>
+                    <p class="section-title mb-8 italic">04 / Expériences</p>
+                    
+                    <div class="space-y-10 md:space-y-12">
+                        <div class="group">
+                            <div class="flex justify-between items-baseline border-b border-black/10 pb-2 group-hover:border-sage transition-colors duration-500">
+                                <h3 class="serif text-3xl md:text-4xl italic group-hover:text-sage transition-colors">Développeur Web (CDPI)</h3>
+                                <span class="text-[10px] md:text-sm uppercase tracking-tighter shrink-0 ml-4">2025 — 2026</span>
+                            </div>
+                            <p class="mt-2 text-gray-400 uppercase text-[10px] tracking-widest font-bold">LaPlateforme, Marseille</p>
+                            <p class="mt-2 serif text-lg text-gray-700 italic text-justify leading-snug">
+                                Parcours en alternance combinant formation intensive et immersions en entreprise sur des projets réels.
+                            </p>
+                        </div>
+
+                        <div class="group">
+                            <div class="flex justify-between items-baseline border-b border-black/10 pb-2 group-hover:border-sage transition-colors duration-500">
+                                <h3 class="serif text-3xl md:text-4xl italic group-hover:text-sage transition-colors">Chef de Salle</h3>
+                                <span class="text-[10px] md:text-sm uppercase tracking-tighter shrink-0 ml-4">2024</span>
+                            </div>
+                            <p class="mt-2 text-gray-400 uppercase text-[10px] tracking-widest font-bold">Maison Volver, Arles</p>
+                            <p class="mt-2 serif text-lg text-gray-700 italic">Management opérationnel d'une brigade de serveurs.</p>
+                        </div>
+
+                        <div class="group">
+                            <div class="flex justify-between items-baseline border-b border-black/10 pb-2 group-hover:border-sage transition-colors duration-500">
+                                <h3 class="serif text-3xl md:text-4xl italic group-hover:text-sage transition-colors">Chef de Salle</h3>
+                                <span class="text-[10px] md:text-sm uppercase tracking-tighter shrink-0 ml-4">2023</span>
+                            </div>
+                            <p class="mt-2 text-gray-400 uppercase text-[10px] tracking-widest font-bold">Bohème, Arles</p>
+                            <p class="mt-2 serif text-lg text-gray-700 italic">Direction du service en période de haute saison.</p>
+                        </div>
+
+                        <div class="group">
+                            <div class="flex justify-between items-baseline border-b border-black/10 pb-2 group-hover:border-sage transition-colors duration-500">
+                                <h3 class="serif text-3xl md:text-4xl italic group-hover:text-sage transition-colors">Chef de Rang</h3>
+                                <span class="text-[10px] md:text-sm uppercase tracking-tighter shrink-0 ml-4">2020 — 2022</span>
+                            </div>
+                            <p class="mt-2 text-gray-400 uppercase text-[10px] tracking-widest font-bold">Cuisine des Comptoirs, Arles</p>
+                            <p class="mt-2 serif text-lg text-gray-700 italic text-justify leading-snug">Gestion de salle, flux de stocks et communication transversale.</p>
+                        </div>
+
+                        <div class="group">
+                            <div class="flex justify-between items-baseline border-b border-black/10 pb-2 group-hover:border-sage transition-colors duration-500">
+                                <h3 class="serif text-3xl md:text-4xl italic group-hover:text-sage transition-colors">Apprenti Serveur</h3>
+                                <span class="text-[10px] md:text-sm uppercase tracking-tighter shrink-0 ml-4">2019</span>
+                            </div>
+                            <p class="mt-2 text-gray-400 uppercase text-[10px] tracking-widest font-bold">La Chassagnette — Les Maisons d'Arles</p>
+                            <p class="mt-2 serif text-lg text-gray-700 italic text-justify leading-snug">Immersion au sein d'une table étoilée : apprentissage de l'exigence et des standards de la haute gastronomie.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <p class="section-title mb-8 italic">05 / Éducation</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 serif text-xl italic">
+                        <div class="p-4 border border-sage/10 bg-sage/[0.02]">
+                            <p class="text-[10px] font-sans not-italic uppercase text-sage mb-1">2018</p>
+                            Licence Droit, Avignon.
+                        </div>
+                        <div class="p-4 border border-sage/10 bg-sage/[0.02]">
+                            <p class="text-[10px] font-sans not-italic uppercase text-sage mb-1">2017</p>
+                            Baccalauréat L, Arles.
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+
+        <footer class="mt-24 pt-8 border-t border-sage/20 flex flex-col md:flex-row justify-between items-center text-[9px] uppercase tracking-[0.3em] text-gray-400 font-bold gap-4">
+            <span class="text-sage font-bold tracking-[0.5em]">THIBAUT MATIAN</span>
+            <span class="text-center md:text-right">Innovation & Gastronomie 2026</span>
+        </footer>
+
+    </div>
+
+</body>
+</html>
